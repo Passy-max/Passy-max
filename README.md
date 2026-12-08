@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Passman Williams 👋
 
-<!--
-**Passy-max/Passy-max** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Mechatronics Engineering Student | Embedded Systems | IoT | Robotics
 
-Here are some ideas to get you started:
+I'm a 500-level Mechatronics Engineering student at the Federal University of Technology, Minna, Nigeria.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about building practical engineering solutions through embedded systems, electronics, IoT, robotics and automation.
+
+### 🛠️ Technical Skills
+- C++ (Intermediate), Python (Basic), HTML (Basic)
+- ESP32, ESP8266/NodeMCU, Arduino Uno
+- Raspberry Pi
+- Arduino IDE, VS Code, MIT App Inventor
+- Firebase and sensor integration
+
+### 🚀 Projects
+
+**Smart Attendance Management System**
+- ESP32-based attendance system.
+- RFID and fingerprint authentication.
+- Attendance records connected to a web platform.
+
+**Smart Water Tank Management System**
+- Ultrasonic water-level monitoring.
+- Automatic water pump control.
+- Firebase remote monitoring and control.
+- Mobile application developed with MIT App Inventor.
+
+### 🔭 Current Learning Interests
+- Drone development and design
+- Robotics and autonomous systems
+- Embedded systems
+- Intelligent automation
+
+### 📫 Contact
+- Email: williamspassman@gmail.com
+- GitHub: https://github.com/Passy-max
+
+---
+*Learning, building and engineering practical solutions.*
